@@ -1,6 +1,6 @@
 # Poe section 1
-# Authors: Julianne Lunsford and Jasmine Ni
-# 
+# Authors: Julianne Lunsford, Jasmine Ni, and Jay Hong
+# Robot completes the coarse within 28 seconds without running into any walls
 
 # Library imports
 from vex import *
